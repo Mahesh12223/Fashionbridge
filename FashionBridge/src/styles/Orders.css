@@ -1,0 +1,11 @@
+.orders-page {
+  min-height: 70vh;
+  padding: 50px 6%;
+}
+
+.order-card {
+  background: white;
+  padding: 25px;
+  margin: 20px 0;
+  border: 1px solid #ddd;
+}

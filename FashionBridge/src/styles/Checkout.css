@@ -1,0 +1,29 @@
+.checkout-page {
+  padding: 60px 6%;
+}
+
+.checkout-page form {
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background: white;
+  padding: 35px;
+}
+
+.checkout-page input,
+.checkout-page textarea,
+.checkout-page button {
+  padding: 13px;
+}
+
+.checkout-page textarea {
+  min-height: 120px;
+}
+
+.checkout-page button {
+  background: #111;
+  color: white;
+  border: none;
+}

@@ -1,0 +1,36 @@
+.product-details {
+  min-height: 70vh;
+  padding: 60px 8%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.product-details img {
+  width: 100%;
+  max-height: 550px;
+  object-fit: cover;
+}
+
+.product-details h1 {
+  margin-bottom: 20px;
+}
+
+.product-details p {
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.product-details button {
+  padding: 14px 25px;
+  background: #111;
+  color: white;
+  border: none;
+}
+
+@media (max-width: 700px) {
+  .product-details {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,46 @@
+.hero {
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: #eee;
+}
+
+.hero h1 {
+  font-size: 50px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 22px;
+}
+
+.hero a {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 30px;
+  background: #111;
+  color: white;
+  text-decoration: none;
+}
+
+.categories {
+  padding: 60px 6%;
+  text-align: center;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.category-grid a {
+  padding: 70px 20px;
+  background: white;
+  color: #111;
+  text-decoration: none;
+  border: 1px solid #ddd;
+}

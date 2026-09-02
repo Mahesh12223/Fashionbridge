@@ -1,0 +1,40 @@
+.payment-page {
+  min-height: 75vh;
+  padding: 50px 6%;
+}
+
+.payment-container {
+  max-width: 600px;
+  margin: auto;
+  background: white;
+  padding: 35px;
+}
+
+.payment-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.payment-methods label {
+  padding: 15px;
+  border: 1px solid #ddd;
+}
+
+.payment-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.payment-container input,
+.payment-container button {
+  padding: 13px;
+}
+
+.payment-container button {
+  background: #111;
+  color: white;
+  border: none;
+}

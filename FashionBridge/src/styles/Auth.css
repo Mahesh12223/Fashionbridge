@@ -1,0 +1,27 @@
+.auth-page {
+  min-height: 75vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-page form {
+  width: 380px;
+  padding: 35px;
+  background: white;
+  border: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth-page input,
+.auth-page button {
+  padding: 13px;
+}
+
+.auth-page button {
+  background: #111;
+  color: white;
+  border: none;
+}

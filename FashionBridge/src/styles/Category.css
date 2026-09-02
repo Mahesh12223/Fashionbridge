@@ -1,0 +1,13 @@
+.category-page {
+  padding: 50px 6%;
+}
+
+.category-page h1 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.category-page > p {
+  text-align: center;
+  margin-bottom: 40px;
+}

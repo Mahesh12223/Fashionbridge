@@ -1,0 +1,197 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Classic White T-Shirt",
+      "category": "Men",
+      "subcategory": "T-Shirts",
+      "price": 799,
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab",
+      "description": "Premium cotton white T-shirt for everyday comfort.",
+      "stock": 25
+    },
+    {
+      "id": "2",
+      "name": "Denim Jacket",
+      "category": "Men",
+      "subcategory": "Jackets",
+      "price": 1999,
+      "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5",
+      "description": "Classic denim jacket with modern styling.",
+      "stock": 15
+    },
+    {
+      "id": "3",
+      "name": "Casual Shirt",
+      "category": "Men",
+      "subcategory": "Shirts",
+      "price": 1199,
+      "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf",
+      "description": "Comfortable casual shirt for everyday wear.",
+      "stock": 20
+    },
+    {
+      "id": "4",
+      "name": "Summer Dress",
+      "category": "Women",
+      "subcategory": "Dresses",
+      "price": 1499,
+      "image": "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446",
+      "description": "Elegant summer dress with a comfortable fit.",
+      "stock": 18
+    },
+    {
+      "id": "5",
+      "name": "Casual Top",
+      "category": "Women",
+      "subcategory": "Tops",
+      "price": 999,
+      "image": "https://images.unsplash.com/photo-1564257577054-7f8f6f2e1d7b",
+      "description": "Stylish casual top for everyday fashion.",
+      "stock": 30
+    },
+    {
+      "id": "6",
+      "name": "Women's Jeans",
+      "category": "Women",
+      "subcategory": "Jeans",
+      "price": 1399,
+      "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246",
+      "description": "Comfortable and stylish denim jeans.",
+      "stock": 22
+    },
+    {
+      "id": "7",
+      "name": "Kids T-Shirt",
+      "category": "Kids",
+      "subcategory": "T-Shirts",
+      "price": 599,
+      "image": "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea",
+      "description": "Soft and comfortable T-shirt for kids.",
+      "stock": 25
+    },
+    {
+      "id": "8",
+      "name": "Kids Party Dress",
+      "category": "Kids",
+      "subcategory": "Dresses",
+      "price": 899,
+      "image": "https://images.unsplash.com/photo-1503919545889-aef636e10ad4",
+      "description": "Beautiful party dress for kids.",
+      "stock": 12
+    }
+  ],
+  "users": [
+    {
+      "id": "rIpqYcU0lX8",
+      "fullName": "mahesh manne",
+      "email": "maheshmanne912@gmail.com",
+      "phone": "6281393373",
+      "password": "Mahesh@123",
+      "role": "user"
+    },
+    {
+      "id": "1",
+      "fullName": "FashionBridge Admin",
+      "email": "admin@fashionbridge.com",
+      "phone": "9876543210",
+      "password": "admin123",
+      "role": "admin"
+    }
+  ],
+  "orders": [
+    {
+      "userId": "rIpqYcU0lX8",
+      "customerName": "mahesh manne",
+      "phone": "6281393373",
+      "address": "34gerb",
+      "city": "hy",
+      "pincode": "543236",
+      "items": [
+        {
+          "id": "2",
+          "name": "Denim Jacket",
+          "category": "Men",
+          "subcategory": "Jackets",
+          "price": 1999,
+          "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5",
+          "description": "Classic denim jacket with modern styling.",
+          "stock": 15,
+          "quantity": 4
+        }
+      ],
+      "total": 7996,
+      "paymentMethod": "COD",
+      "paymentStatus": "Pending",
+      "orderStatus": "Confirmed",
+      "date": "01/09/2026, 20:49:13",
+      "id": "cvr_MhOOjc4"
+    },
+    {
+      "userId": "rIpqYcU0lX8",
+      "customerName": "fee",
+      "phone": "4353",
+      "address": "gtrtbrtg",
+      "city": "gth",
+      "pincode": "5656",
+      "items": [
+        {
+          "id": "1",
+          "name": "Classic White T-Shirt",
+          "category": "Men",
+          "subcategory": "T-Shirts",
+          "price": 799,
+          "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab",
+          "description": "Premium cotton white T-shirt for everyday comfort.",
+          "stock": 25,
+          "quantity": 2
+        }
+      ],
+      "total": 1598,
+      "paymentMethod": "UPI",
+      "paymentStatus": "Paid",
+      "orderStatus": "Confirmed",
+      "date": "01/09/2026, 20:50:19",
+      "id": "81gHIj0rSNU"
+    },
+    {
+      "userId": "rIpqYcU0lX8",
+      "customerName": "mahesh manne",
+      "phone": "6281393373",
+      "address": "asddfgjk",
+      "city": "hy",
+      "pincode": "1232345",
+      "items": [
+        {
+          "id": "2",
+          "name": "Denim Jacket",
+          "category": "Men",
+          "subcategory": "Jackets",
+          "price": 1999,
+          "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5",
+          "description": "Classic denim jacket with modern styling.",
+          "stock": 15,
+          "quantity": 3
+        },
+        {
+          "id": "8",
+          "name": "Kids Party Dress",
+          "category": "Kids",
+          "subcategory": "Dresses",
+          "price": 899,
+          "image": "https://images.unsplash.com/photo-1503919545889-aef636e10ad4",
+          "description": "Beautiful party dress for kids.",
+          "stock": 12,
+          "quantity": 2
+        }
+      ],
+      "total": 7795,
+      "paymentMethod": "UPI",
+      "paymentStatus": "Paid",
+      "orderStatus": "Confirmed",
+      "date": "01/09/2026, 21:44:53",
+      "id": "lYWCVDUMBvc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
