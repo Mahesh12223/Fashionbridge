@@ -46,7 +46,7 @@
       "category": "Women",
       "subcategory": "Tops",
       "price": 999,
-      "image": "https://images.unsplash.com/photo-1564257577054-7f8f6f2e1d7b",
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTpJ8rNxh3gYpBuxUXDj6kTaSZZInbQ636PBJv3r_LulvTXFA1bRewUhMyxKoXRbEtc8AveN7fT69KFdCjR3kWIMn2vPuBRTQ",
       "description": "Stylish casual top for everyday fashion.",
       "stock": 30
     },
@@ -97,6 +97,14 @@
       "phone": "9876543210",
       "password": "admin123",
       "role": "admin"
+    },
+    {
+      "name": "Manne Mahesh",
+      "email": "maheshmannef4@gmail.com",
+      "phone": "6281393373",
+      "password": "Mahesh@123",
+      "role": "user",
+      "id": "R8dd9KGML6g"
     }
   ],
   "orders": [

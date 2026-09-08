@@ -22,16 +22,28 @@ function Home() {
           <Link to="/men">
             <h2>Men</h2>
             <p>Men's Collection</p>
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSukrKz13J0GWigD8HroDQjYTNIdj8uelFGqjXP8qDNEQ&s=10"
+              alt=""
+            />
           </Link>
 
           <Link to="/women">
             <h2>Women</h2>
             <p>Women's Collection</p>
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb66lNz9d6pT3ht6Dy3BMQ2zRFuJKwRzm4EdZqhiP6xg&s=10"
+              alt=""
+            />
           </Link>
 
           <Link to="/kids">
             <h2>Kids</h2>
             <p>Kids' Collection</p>
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLopLavBhY5D2XOlxMwa5f6Sq9JfRE89am6zTF3vlm_A&s=10"
+              alt=""
+            />
           </Link>
         </div>
       </section>
