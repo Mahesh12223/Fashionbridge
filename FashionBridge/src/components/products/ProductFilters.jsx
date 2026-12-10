@@ -72,7 +72,7 @@ export const ProductFilters = () => {
           <input
             type="range"
             min="30"
-            max="500"
+            max="5000"
             step="10"
             value={filters.priceRange[1]}
             onChange={(e) =>
@@ -82,7 +82,7 @@ export const ProductFilters = () => {
           />
           <div className="price-range-labels">
             <span>₹30</span>
-            <span>₹500</span>
+            <span>₹5000</span>
           </div>
         </div>
       </div>
