@@ -1,27 +1,148 @@
-.auth-page {
-  min-height: 75vh;
+/* FashionBridge Auth (Login & Register) Styles */
+
+.auth-page-container {
+  min-height: 80vh;
   display: flex;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
+  padding: 3rem 1.5rem;
+  background: radial-gradient(circle at top right, rgba(197, 168, 128, 0.12), transparent 40%),
+              radial-gradient(circle at bottom left, rgba(15, 23, 42, 0.05), transparent 50%);
 }
 
-.auth-page form {
-  width: 380px;
-  padding: 35px;
-  background: white;
-  border: 1px solid #ddd;
+.auth-card {
+  width: 100%;
+  max-width: 480px;
+  background-color: #ffffff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem;
+  box-shadow: var(--shadow-lg);
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.auth-logo-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 0.75rem;
+}
+
+.auth-title {
+  font-family: var(--font-serif);
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 0.35rem;
+}
+
+.auth-subtitle {
+  font-size: 0.88rem;
+  color: var(--color-text-muted);
+}
+
+/* Auth Tabs Switcher */
+.auth-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: var(--color-surface);
+  padding: 4px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 1.75rem;
+}
+
+.auth-tab-btn {
+  padding: 0.65rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  border-radius: var(--radius-xs);
+  transition: all var(--transition-fast);
+  text-align: center;
+}
+
+.auth-tab-btn.active {
+  background-color: #ffffff;
+  color: var(--color-primary);
+  box-shadow: var(--shadow-subtle);
+}
+
+/* Regex Password Strength Meter */
+.password-strength-box {
+  margin-top: 0.4rem;
+  margin-bottom: 0.6rem;
+}
+
+.strength-bar-track {
+  height: 4px;
+  width: 100%;
+  background-color: var(--color-border);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  margin-bottom: 0.35rem;
+}
+
+.strength-bar-fill {
+  height: 100%;
+  transition: all 0.3s ease;
+}
+
+.strength-label-text {
+  font-size: 0.75rem;
   display: flex;
-  flex-direction: column;
-  gap: 15px;
+  justify-content: space-between;
+  color: var(--color-text-muted);
 }
 
-.auth-page input,
-.auth-page button {
-  padding: 13px;
+/* Demo Credentials Quick Switcher */
+.demo-accounts-box {
+  margin-top: 1.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px dashed var(--color-border);
+  text-align: center;
 }
 
-.auth-page button {
-  background: #111;
-  color: white;
-  border: none;
+.demo-accounts-title {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-text-muted);
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+.demo-accounts-btns {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.demo-login-btn {
+  padding: 0.45rem 0.85rem;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xs);
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--color-primary);
+  transition: all var(--transition-fast);
+}
+
+.demo-login-btn:hover {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
+
+@media (max-width: 520px) {
+  .auth-card {
+    padding: 1.75rem 1.25rem;
+  }
 }

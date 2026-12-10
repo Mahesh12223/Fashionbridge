@@ -1,46 +1,231 @@
-.hero {
-  min-height: 500px;
+/* FashionBridge Home Page Styles */
+
+/* Hero Section */
+.hero-section {
+  position: relative;
+  min-height: 82vh;
   display: flex;
   align-items: center;
-  justify-content: center;
-  text-align: center;
-  background: #eee;
+  background: linear-gradient(rgba(15, 23, 42, 0.45), rgba(15, 23, 42, 0.7)),
+              url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1800&q=85') center/cover no-repeat;
+  color: #ffffff;
+  padding: 4rem 0;
+  margin-bottom: 4.5rem;
 }
 
-.hero h1 {
-  font-size: 50px;
-  margin-bottom: 15px;
+.hero-content {
+  max-width: 680px;
 }
 
-.hero p {
-  font-size: 22px;
-}
-
-.hero a {
+.hero-badge {
   display: inline-block;
-  margin-top: 25px;
-  padding: 14px 30px;
-  background: #111;
-  color: white;
-  text-decoration: none;
+  background-color: rgba(197, 168, 128, 0.25);
+  border: 1px solid var(--color-accent);
+  color: #fce7cf;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  padding: 0.4rem 1.1rem;
+  border-radius: var(--radius-full);
+  margin-bottom: 1.5rem;
+  backdrop-filter: blur(8px);
 }
 
-.categories {
-  padding: 60px 6%;
-  text-align: center;
+.hero-title {
+  font-family: var(--font-serif);
+  font-size: 3.8rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+  color: #ffffff;
+}
+
+.hero-description {
+  font-size: 1.15rem;
+  color: #e2e8f0;
+  line-height: 1.6;
+  margin-bottom: 2.2rem;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+
+/* Category Spotlights */
+.categories-section {
+  padding: 2rem 0 4.5rem;
 }
 
 .category-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
-  margin-top: 30px;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
 }
 
-.category-grid a {
-  padding: 70px 20px;
-  background: white;
-  color: #111;
-  text-decoration: none;
-  border: 1px solid #ddd;
+.category-card {
+  position: relative;
+  height: 420px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  transition: all var(--transition-normal);
+}
+
+.category-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-hover);
+}
+
+.category-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.category-card:hover .category-card-img {
+  transform: scale(1.08);
+}
+
+.category-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(15, 23, 42, 0.85) 0%, rgba(15, 23, 42, 0.2) 60%, transparent 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.8rem;
+  color: #ffffff;
+}
+
+.category-card-tag {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--color-accent);
+  margin-bottom: 0.4rem;
+}
+
+.category-card-title {
+  font-family: var(--font-serif);
+  font-size: 1.65rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.category-card-link {
+  font-size: 0.86rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: #ffffff;
+  opacity: 0.9;
+  transition: gap var(--transition-fast);
+}
+
+.category-card:hover .category-card-link {
+  gap: 0.65rem;
+  color: var(--color-accent);
+}
+
+/* Promotional Feature Banner */
+.promo-banner {
+  background: linear-gradient(135deg, #111827 0%, #1e293b 100%);
+  border-radius: var(--radius-lg);
+  padding: 4rem;
+  color: #ffffff;
+  margin: 4.5rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.promo-banner::before {
+  content: '';
+  position: absolute;
+  right: -50px;
+  top: -50px;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(197, 168, 128, 0.2) 0%, transparent 70%);
+  border-radius: 50%;
+}
+
+.promo-banner-content {
+  max-width: 540px;
+  z-index: 2;
+}
+
+.promo-banner-tag {
+  color: var(--color-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  display: block;
+}
+
+.promo-banner-title {
+  font-family: var(--font-serif);
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.promo-banner-text {
+  color: #94a3b8;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 1.8rem;
+}
+
+.promo-code-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px dashed var(--color-accent);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-sm);
+  font-family: monospace;
+  font-size: 1.05rem;
+  color: var(--color-accent);
+  margin-left: 1rem;
+}
+
+/* Responsive Rules for Home */
+@media (max-width: 1024px) {
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .hero-title {
+    font-size: 2.9rem;
+  }
+  .promo-banner {
+    flex-direction: column;
+    padding: 2.5rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-title {
+    font-size: 2.2rem;
+  }
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+  .category-card {
+    height: 340px;
+  }
+  .hero-actions {
+    flex-direction: column;
+  }
 }
